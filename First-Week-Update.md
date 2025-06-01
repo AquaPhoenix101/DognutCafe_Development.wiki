@@ -14,6 +14,8 @@ This game visually takes inspiration from Donut County by Ben Esposito. As this 
 ## Launch Variation
 I have made a big change for how the doughnuts launch. Instead of flying straight up, colliding with the previously launched doughnut, and falling down into the void...doughnuts now ignore collision with each other and fly off in a "random" direction. Additionally, a delay timer has been implemented so that the doughnuts aren't so predictable.
 
+![DognutCafe_LaunchVariation](https://github.com/user-attachments/assets/f9cb6536-1b0b-47d6-829d-010df797f527)
+
 ## Level System
 I plan to create a handful of levels for this game, as of now I'm thinking 5. These levels will see different doughnuts launched, score minimums to succeed, and of course, more doughnuts the further along players get. I wanted to start with this implementation early such that I can continually update it as more features are created.
 
