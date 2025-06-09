@@ -1,7 +1,7 @@
 # Design Goals
-While this is not my first solo development project, it IS my first solo development project where I'm intending to do full art creation. In previous projects, I've been content using low-fidelity assets or assets created by other developers. However, now that I have a fully released game under my belt (LINK: https://aquaphoenix101.itch.io/bewitched-bones), I have the desire to ease myself into 3D modelling. That is part of the choice for the doughnut / hotdog gameplay; simply shaped and easily recognizable objects.
+While this is not my first solo development project, it IS my first solo development project where I'm intending to do full art creation. In previous projects, I've been content using assets released and created by other developers on the Unity Asset Store. However, now that I have a fully released game under my belt (LINK: https://aquaphoenix101.itch.io/bewitched-bones), I have the desire to teach myself into 3D modelling. That is part of the choice for the doughnut / hotdog gameplay; simply shaped and easily recognizable objects.
 
-In short, this project is a driving tool for me to learn 3D modelling software like blender.
+In short, this project is a driving tool for me to learn the 3D modelling software, Blender.
 
 # Gameplay Premise
 At the Dognut Cafe, workers are tasked with creating our titular treat. Patrons from across counties come to get a taste of our piping hot dognuts. Cooked by our employees and immediately sent out to patrons, dognuts are the ultimate treat when it comes to airborne delivery. Workers are encouraged to work as long as possible as serve more patrons before clocking out for the day.
